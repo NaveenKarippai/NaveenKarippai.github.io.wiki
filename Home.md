@@ -11,6 +11,10 @@ Welcome to the NaveenKarippai.github.io wiki!
 
 [getpelican](http://docs.getpelican.com/en/stable/)
 
+### Theme Docs
+
+[minimalx-article-format](https://fabianbloggt.de/minimalx-article-format.html)
+
 ### Start local server ([pelican-quickstart](http://docs.getpelican.com/en/stable/quickstart.html))
 
 * Compile files - under root directory, run `pelican content`
