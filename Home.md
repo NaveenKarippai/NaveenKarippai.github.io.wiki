@@ -1,15 +1,11 @@
 Welcome to the NaveenKarippai.github.io wiki!
 
-### Download files locally
+### Local Dev Env
 
  1. `git clone` the repo
  2. cd repo
  3. `git submodule init`
  4. `git submodule update`
-
-### Local Dev Env
-
-* Add `export SITEURL="http://localhost:8000"` on zshrc/bashrc file to set SITEURL for local dev server
 
 ### Pelican Docs
 
