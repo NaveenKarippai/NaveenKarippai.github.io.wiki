@@ -8,4 +8,6 @@ Navigate to docker/ subdirectory on project and run `docker build -t yellow-elep
 
 ## Start Docker Container
 
-Navigate to root directory of project and run `docker run -p 8000:8000 -v $PWD:/tmp -it yellow-elephant /bin/sh` to get shell access to docker image. The HTTP Server can be accessed on `localhost:8000`
+Navigate to root directory of project and run `docker run -p 8000:8000 -v $PWD:/home/tux -it yellow-elephant /bin/sh` to get shell access on docker container.
+
+The HTTP Server can be accessed on `localhost:8000`
