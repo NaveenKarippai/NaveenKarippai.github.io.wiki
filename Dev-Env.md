@@ -23,6 +23,12 @@ Welcome to the NaveenKarippai.github.io wiki!
     `python -m pelican.server`
     visit: http://localhost:8000/ on web browser
 
+## Start local server with make (recompile changes)
+
+1. make regenerate 
+2. make serve
+* use tmux 
+
 ### CI server
 
 [travis-ci](https://travis-ci.org/) is used to compile, check for errors and deploy the site. In case, a build fails, the site is not deployed and previous version continues to stay alive.
