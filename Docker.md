@@ -19,3 +19,9 @@ checkout: [volume-mounting-ssh](https://nickjanetakis.com/blog/docker-tip-56-vol
 TL;DR: pass multiple -v arguments to mount multiple volumes on a Docker container.
 
 (Linux) : `docker run -p 8000:8000 -v $PWD:/home/tux -v ~/.ssh:/home/tux/.ssh:ro -it yellow-elephant /bin/sh`
+
+## Reference Docs:
+
+[Dockerfile](https://docs.docker.com/engine/reference/builder/)
+
+[docker-cheat-sheet](https://github.com/wsargent/docker-cheat-sheet)
