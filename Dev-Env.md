@@ -17,19 +17,19 @@ Welcome to the NaveenKarippai.github.io wiki!
 
 ### Start local server ([pelican-quickstart](http://docs.getpelican.com/en/stable/quickstart.html))
 
-* Compile files - under root directory, run `pelican content`
+* Compile files - under the root directory, run `pelican content`
 * Preview site locally - 
     `cd ~/projects/yoursite/output`
     `python -m pelican.server`
     visit: http://localhost:8000/ on web browser
 
-## Start local server with make (recompile changes)
+## Start the local server with make (recompile changes)
 
 1. make regenerate 
 2. make serve
 * use tmux 
 
-### CI server
+### CI/CD server
 
 [travis-ci](https://travis-ci.org/) is used to compile, check for errors and deploy the site. In case, a build fails, the site is not deployed and previous version continues to stay alive.
 
